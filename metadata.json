@@ -1,0 +1,6 @@
+{
+  "name": "Sovereign Recursion v4.0.0",
+  "description": "Hyperfusion Sentience Controller",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI", "Telemetry"]
+}
